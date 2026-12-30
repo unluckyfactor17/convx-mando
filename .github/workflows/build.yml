@@ -6,7 +6,7 @@ on:
       test_release:
         description: Build a signed Universal GMS release APK for manual testing
         type: boolean
-        default: true
+        default: false
   push:
     branches: [ '**' ]
     paths-ignore:
